@@ -1,0 +1,19 @@
+{
+  "pad_name": "NotemapPad",
+  "_comentario": "Mapeo intervalo de la escala (LA menor natural, fold) -> boton del gamepad NES virtual. Los grados 0..6 son las notas de la escala en cualquier octava (modo fold). El re-ataque de una nota (retrigger) emite un tap sobre el boton indicado; usa 'same' (null) para repetir el mismo boton (p. ej. fuego rapido). Edita libremente.",
+  "interval_map": {
+    "0": "right",
+    "1": "b",
+    "2": "a",
+    "3": "start",
+    "4": "select",
+    "5": "up",
+    "6": "down"
+  },
+  "retrigger": {
+    "mode": "tap",
+    "button": null
+  },
+  "out_of_scale": null,
+  "tap_ms": 60
+}

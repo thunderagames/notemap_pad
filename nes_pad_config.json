@@ -1,0 +1,35 @@
+{
+  "_comentario": "Configuracion de libnotemap para el gamepad NES con guitarra (BOSS ME-25). Basada en el perfil electric_guitar_hiz validado por el usuario (H4/H5); dispositivo fijado por nombre y escala en modo fold (cualquier octava).",
+  "config_version": 1,
+  "audio_input": {
+    "device_name": "ME-25 Estereo analogico",
+    "device_index": -1,
+    "channel_index": 0,
+    "sample_rate": 48000,
+    "buffer_size_frames": 128,
+    "input_gain_db": 0.0
+  },
+  "signal_conditioning": {
+    "noise_gate_dbfs": -96.8,
+    "highpass_cutoff_hz": 60.0,
+    "lowpass_cutoff_hz": 1800.0
+  },
+  "detector": {
+    "algorithm": "bacf",
+    "a4_reference_hz": 440.0,
+    "min_frequency_hz": 70.0,
+    "max_frequency_hz": 1300.0,
+    "min_confidence": 0.55,
+    "confirmation_frames": 2,
+    "retrigger_delta_db": 7.0,
+    "enter_tolerance_cents": 20.0,
+    "exit_tolerance_cents": 80.0
+  },
+  "scale_mapping": {
+    "root_note": "A",
+    "scale_preset": "natural_minor",
+    "octave_mode": "fold",
+    "anchor_midi_note": 40,
+    "max_interval": 7
+  }
+}
